@@ -8,7 +8,7 @@
 # update.py 刷新 pkgver 与校验和。
 
 pkgname=teleagent
-pkgver=3.2.0
+pkgver=3.3.0
 pkgrel=1
 pkgdesc="星辰超级智能体 TeleAgent - 中国电信自研 AI 办公助手（桌面版）"
 arch=('x86_64' 'aarch64')
@@ -24,8 +24,8 @@ source=('teleagent-launcher.sh')
 source_x86_64=("teleagent-${pkgver}-amd64.deb::https://cdn01.teleai.com.cn/packages/${pkgver}/TeleAgent-${pkgver}-amd64.deb")
 source_aarch64=("teleagent-${pkgver}-arm64.deb::https://cdn01.teleai.com.cn/packages/${pkgver}/TeleAgent-${pkgver}-arm64.deb")
 sha256sums=('4e1abfd03a9e160aa75cfb93400327e7d34c47f2c09d06af553f100ea3c8886a')
-sha256sums_x86_64=('af9465435276e6f1a69f8781c504e66ef9ef1a880d5399606298f10199b5ac74')
-sha256sums_aarch64=('aea5c2e42f4035f43a5f166e51bf12419edf5a3649bfe7f85fe62bda5bcbc044')
+sha256sums_x86_64=('7dc0a79d2c85250684374da7709758dfb90117d31fb7ef4b5a667fbba428c818')
+sha256sums_aarch64=('795400738d36d45404228cc88e9364dfbe2ea4ea070de83589eca15e92dcd4c0')
 
 package() {
     cd "$srcdir"
